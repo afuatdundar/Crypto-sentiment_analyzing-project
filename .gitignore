@@ -1,0 +1,17 @@
+# Sanal Ortam klasörleri
+venv/
+*.venv
+env/
+.env
+
+# Python cache dosyaları
+__pycache__/
+*.pyc
+
+# IDE konfigürasyon dosyaları
+.idea/
+.vscode/
+
+# İşletim sistemi özel dosyaları
+.DS_Store
+Thumbs.db
